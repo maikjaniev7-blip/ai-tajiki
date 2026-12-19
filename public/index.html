@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tg">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07111f"><meta name="description" content="AI TAJIKI — Your AI. Your Language. Your Future.">
+<title>AI TAJIKI — Your AI. Your Language. Your Future.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<a class="brand" href="#" data-page="home"><span class="brand-mark">✦</span><span>AI <b>TAJIKI</b><small>Your AI. Your Language.</small></span></a>
+<div class="side-label" data-i18n="workspace">WORKSPACE</div>
+<nav class="nav-list">
+<button class="nav-item active" data-page="home"><span>⌂</span><i data-i18n="home">Home</i></button>
+<button class="nav-item" data-page="chat"><span>◉</span><i data-i18n="chat">AI Chat</i></button>
+<button class="nav-item" data-page="tools"><span>✧</span><i data-i18n="tools">AI Tools</i></button>
+<button class="nav-item" data-page="history"><span>◷</span><i data-i18n="history">History</i></button>
+</nav>
+<div class="side-label second-label" data-i18n="account">ACCOUNT</div>
+<nav class="nav-list"><button class="nav-item" data-page="profile"><span>♙</span><i data-i18n="profile">Profile</i></button><button class="nav-item" data-page="settings"><span>⚙</span><i data-i18n="settings">Settings</i></button></nav>
+<div class="sidebar-bottom"><div class="status-dot"></div><span data-i18n="ready">AI workspace ready</span><span class="version">v1.0</span></div>
+</aside>
+<main class="main-area">
+<header class="topbar"><button class="icon-btn mobile-menu" id="menuBtn" aria-label="Menu">☰</button><div class="breadcrumb"><span>AI TAJIKI</span><b>/</b><strong id="pageTitle">Home</strong></div><div class="top-actions"><span class="online-pill"><i></i><span data-i18n="online">Online</span></span><select id="languageSelect" class="language-select" aria-label="Language"><option value="tg">🇹🇯 Тоҷикӣ</option><option value="ru">🇷🇺 Русский</option><option value="en">🇬🇧 English</option></select><button class="avatar" data-page="profile">T</button></div></header>
+<div class="content" id="content">
+<section class="page active" id="page-home">
+<div class="hero"><div class="hero-copy"><div class="eyebrow"><span class="spark">✦</span> <span data-i18n="nextgen">NEXT-GENERATION INTELLIGENCE</span></div><h1 data-i18n="heroTitle">Your ideas.<br><em>Without limits.</em></h1><p data-i18n="heroText">A smarter way to create, explore and get things done — powered by AI, made for your language.</p><button class="primary-btn" data-page="chat"><span data-i18n="startChat">Start chatting</span><b>↗</b></button><div class="hero-note"><span class="pulse"></span><span data-i18n="tagline">Your AI. Your Language. Your Future.</span></div></div><div class="orb-wrap"><div class="orb"><div class="orb-core">✦</div></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="orb-chip chip-one">AI · TAJIKI</span><span class="orb-chip chip-two">∞ IDEAS</span></div><div class="hero-grid"></div></div>
+<div class="section-heading"><div><span class="eyebrow" data-i18n="workspaceTools">YOUR WORKSPACE</span><h2 data-i18n="exploreTools">Explore AI tools</h2></div><button class="text-btn" data-page="tools" data-i18n="viewAll">View all ↗</button></div>
+<div class="tool-grid">
+<button class="tool-card" data-tool="chat"><span class="tool-icon blue">◉</span><span class="tool-name">AI Chat</span><span class="tool-desc" data-i18n="chatDesc">Ask anything, learn faster</span><b>↗</b></button>
+<button class="tool-card" data-tool="image"><span class="tool-icon violet">▧</span><span class="tool-name">AI Image</span><span class="tool-desc" data-i18n="imageDesc">Turn words into visuals</span><b>↗</b></button>
+<button class="tool-card" data-tool="video"><span class="tool-icon cyan">▶</span><span class="tool-name">AI Video</span><span class="tool-desc" data-i18n="videoDesc">Bring your ideas to life</span><b>↗</b></button>
+<button class="tool-card" data-tool="voice"><span class="tool-icon pink">♫</span><span class="tool-name">AI Voice</span><span class="tool-desc" data-i18n="voiceDesc">Give your words a voice</span><b>↗</b></button>
+<button class="tool-card" data-tool="translate"><span class="tool-icon green">文</span><span class="tool-name">AI Translator</span><span class="tool-desc" data-i18n="translateDesc">Tajik, Russian, English</span><b>↗</b></button>
+<button class="tool-card" data-tool="writer"><span class="tool-icon orange">✎</span><span class="tool-name">AI Writer</span><span class="tool-desc" data-i18n="writerDesc">Create content that connects</span><b>↗</b></button>
+<button class="tool-card" data-tool="prompt"><span class="tool-icon gold">⌘</span><span class="tool-name">AI Prompt</span><span class="tool-desc" data-i18n="promptDesc">Craft powerful AI prompts</span><b>↗</b></button>
+</div>
+<div class="bottom-banner"><div class="banner-icon">✧</div><div><b data-i18n="madeFor">Built for your next big idea.</b><p data-i18n="madeForText">One workspace. Endless possibilities.</p></div><button data-page="tools" class="text-btn" data-i18n="discover">Discover tools ↗</button></div>
+</section>
+<section class="page" id="page-chat"><div class="page-heading"><div><span class="eyebrow">AI ASSISTANT</span><h1 data-i18n="chatHeading">Let's think together.</h1><p data-i18n="chatSub">Ask a question, explore an idea or solve a problem.</p></div><button class="secondary-btn" id="newChat">＋ <span data-i18n="newChat">New chat</span></button></div><div class="chat-layout"><div class="chat-panel"><div class="chat-messages" id="chatMessages"><div class="welcome-message"><div class="welcome-icon">✦</div><h3 data-i18n="hello">Салом! How can I help?</h3><p data-i18n="helloSub">Your AI assistant is ready. Start with a question below.</p><div class="suggestions"><button data-suggest="Explain a complex topic in simple words">Explain something</button><button data-suggest="Help me brainstorm creative ideas">Brainstorm ideas</button><button data-suggest="Help me write a professional message">Write something</button></div></div></div><form class="chat-compose" id="chatForm"><textarea id="chatInput" rows="1" placeholder="Message AI TAJIKI..." data-i18n-placeholder="messagePlaceholder"></textarea><button class="send-btn" type="submit" aria-label="Send">↑</button></form><div class="disclaimer" data-i18n="disclaimer">AI can make mistakes. Check important information.</div></div><aside class="chat-side"><span class="eyebrow" data-i18n="quickTips">QUICK TIPS</span><h3 data-i18n="betterResults">Get better results</h3><p data-i18n="tipOne">Be specific about what you need.</p><p data-i18n="tipTwo">Add context and examples.</p><p data-i18n="tipThree">Ask follow-up questions.</p></aside></div></section>
+<section class="page" id="page-tools"><div class="page-heading"><div><span class="eyebrow">AI STUDIO</span><h1 data-i18n="allTools">All AI tools</h1><p data-i18n="toolsSub">A creative toolkit for everything you want to do.</p></div></div><div class="tools-list" id="toolsList"></div></section>
+<section class="page" id="page-history"><div class="page-heading"><div><span class="eyebrow">YOUR ACTIVITY</span><h1 data-i18n="historyHeading">History</h1><p data-i18n="historySub">Your recent AI conversations and creations.</p></div><button class="secondary-btn" id="clearHistory" data-i18n="clearHistory">Clear history</button></div><div id="historyList" class="history-list"></div></section>
+<section class="page" id="page-profile"><div class="page-heading"><div><span class="eyebrow">YOUR ACCOUNT</span><h1 data-i18n="profileHeading">Profile</h1><p data-i18n="profileSub">Your personal AI workspace.</p></div></div><div class="settings-card profile-card"><div class="profile-avatar">T</div><div><h2>AI TAJIKI User</h2><p data-i18n="localProfile">Personal workspace · This browser</p></div><span class="profile-badge" data-i18n="active">ACTIVE</span></div><div class="settings-card"><h3 data-i18n="privacyTitle">Privacy & data</h3><p data-i18n="privacyText">Your chat history is stored locally in this browser. API keys remain on the server and are never sent to the browser.</p></div></section>
+<section class="page" id="page-settings"><div class="page-heading"><div><span class="eyebrow">PREFERENCES</span><h1 data-i18n="settingsHeading">Settings</h1><p data-i18n="settingsSub">Make AI TAJIKI work the way you like.</p></div></div><div class="settings-card"><h3 data-i18n="language">Language</h3><p data-i18n="languageSub">Choose your preferred interface language.</p><select id="settingsLanguage" class="form-select"><option value="tg">🇹🇯 Тоҷикӣ</option><option value="ru">🇷🇺 Русский</option><option value="en">🇬🇧 English</option></select></div><div class="settings-card"><h3 data-i18n="serviceStatus">AI service status</h3><p id="serviceStatus" data-i18n="checking">Checking server configuration…</p><button class="secondary-btn" id="checkStatus" data-i18n="checkAgain">Check again</button></div><div class="settings-card"><h3 data-i18n="dataControls">Data controls</h3><p data-i18n="dataControlsSub">Remove locally saved conversations from this browser.</p><button class="danger-btn" id="deleteData" data-i18n="deleteData">Delete local history</button></div></section>
+</div>
+<footer class="footer"><span>© 2026 AI TAJIKI</span><span data-i18n="footerTag">Made with intelligence. Inspired by Tajikistan 🇹🇯</span></footer>
+</main>
+</div>
+<div class="modal-backdrop" id="toolModal"><div class="tool-modal"><button class="modal-close" id="closeModal">×</button><div class="modal-kicker" id="modalKicker">AI STUDIO</div><h2 id="modalTitle">AI Tool</h2><p id="modalDescription"></p><form id="toolForm"><div id="modalFields"></div><button class="primary-btn modal-submit" type="submit"><span id="modalSubmitText">Generate</span><b>↗</b></button></form><div id="toolResult" class="tool-result" aria-live="polite"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js" defer></script>
+</body></html>
