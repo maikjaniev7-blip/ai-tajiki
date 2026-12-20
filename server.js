@@ -80,7 +80,7 @@ const server = http.createServer(async (req, res) => {
       if (url.pathname === "/api/image") {
         const prompt = String(input.prompt || "").trim();
         if (!prompt) return json(res, 400, { error:"Describe the image you want to create." });
-        const data = await openai("/images/generations", {
+        const data = { data: [{ url: "https://image.pollinations.ai/prompt/" + encodeURIComponent(prompt) + "?width=1024&height=1024&nologo=true&seed=" + Date.now() }] }; if (false) await ai("/images/generations", {
           model:process.env.OPENAI_IMAGE_MODEL || "gpt-image-1",
           prompt:prompt.slice(0,4000),
           size:"1024x1024"
